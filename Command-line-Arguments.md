@@ -16,6 +16,7 @@
 | `--markdown` | `$PWD/munki-mscp-generation-summary.md` | Optional flag. Specifies the file name to print markdown summary of how the rules were processed by this script to. |
 
 Default behaviours:
+
 If no baseline path is specified, `munki-mscp-generator` will attempt to find the baseline file. If `--baseline-name` is set, `munki-mscp-generator` will attempt to find a match firstly within the `--folder`'s `baselines` folder, then in current directory's `baselines` folder and finally in the current directory itself. The first found match is used. If no `--baseline-name` is set, `munki-mscp-generator` will attempt to find a `baselines` folder in the `--folder` directory, or the current directory's `baselines` folder. If such a folder is found and contains only one .yaml or .yml file, this is used as the baseline. If these folders are empty, or no such folder can be found `munki-mscp-generator` will generate a munki item for every rule it finds.
 
 If `--custom` and `--rules` is not set, the `custom` and `rules` folders will be searched for in the `--folder` directory if set, and otherwise in the current directory. The rules folder must be found for `munki-mscp-generator` to run. 
