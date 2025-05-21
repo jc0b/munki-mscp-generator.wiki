@@ -17,3 +17,5 @@ This will generate all of the Munki pkginfo for the `cis_lvl2` baseline, and pla
 You can read more about the configuration options in:
 * [Command-line Arguments](Command-line-Arguments)
 * [Supported Configuration Keys](Supported-Configuration-Keys)
+
+You can see example configurations [here](Example-Configurations)
