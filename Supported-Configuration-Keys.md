@@ -1,4 +1,4 @@
-You can configure the behaviour of `munki-mscp-generator` with a YAML-formatted configuration file. By default, `munki-mscp-generator` will look for a configuration file named `config.yaml` in the current working directory, and failing this uses hard coded defaults. You can alternatively use the `-y` or `--config` flag to pass the path to a configuration file.
+You can configure some of the behaviour of `munki-mscp-generator` with a YAML-formatted configuration file. By default, `munki-mscp-generator` will look for a configuration file named `config.yaml` in the current working directory, and failing this uses hard coded defaults. You can alternatively use the `-y` or `--config` flag to pass the path to a configuration file.
 
 ## Top-level keys
 |	Name	| Type | Required | Description	|
