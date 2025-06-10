@@ -4,7 +4,7 @@ You can configure some of the behaviour of `munki-mscp-generator` with a YAML-fo
 |	Name	| Type | Description	|
 |-----------|------|-------------|
 | `fields_from_rule` | dict  | Maps fields in the mSCP rule to fields in the Munki pkginfo. Useful for populating the pkginfo. The Munki `name` field is always mapped to the rule `id` field. If the specified field does not exist in the rule, the Munki pkginfo key will not be created. |
-| `static_fields` | dict  | Specifies values to set in the generated Munki pkginfo. Useful for fields that should be common across all generated Munki items. |
+| `static_fields` | dict  | Specifies values to set in the generated Munki pkginfo. Useful for fields that should be common across all generated Munki items. The key value pairs in this dict correspond to the key value pairs that should be generated Munki pkginfo. |
 | `metadata` | dict  | Specifies values to set in the `_metadata` dict in the generated Munki pkginfo. Using the special value "today" will set the value of the specified key to be the timestamp of the `munki-mscp-generator` run. If unset, the `_metadata` dict will not be created. |
 | `odv_default` | string  | Specifies the default Organization Defined Value (ODV) to use for rules, if otherwise unspecified by your custom ODVs. If unset, will default to the value of `parent_values` in your baseline. |
 | `odv_level` | dict | Specifies deviations from `odv_default`. Each key of this dict should be an ODV level, with a list of rules to apply it to as the value. |
